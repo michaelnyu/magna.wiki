@@ -26,15 +26,16 @@ Welcome to the magna wiki!
 
 - Response: Status 200
 ```json
-[
-  {
-    "text": "<string>",
-    "song_service": "<int>",
-    "song_id": "<string>",
-    "donation_amount": "<int>",
-  },
-  ...
-]
+{
+   "submissions": [
+      {
+        "text": "<string>",
+        "song_service": "<int>",
+        "song_id": "<string>",
+        "donation_amount": "<int>",
+      },
+    ]
+}
 ```
 
 #### `GET /api/topdonors`
@@ -42,15 +43,16 @@ Welcome to the magna wiki!
 
 - Response: Status 200
 ```json
-[
-  {
-    "text": "<string>",
-    "song_service": "<int>",
-    "song_id": "<string>",
-    "donation_amount": "<int>",
-  },
-  ...
-]
+{
+   "submissions": [
+      {
+        "text": "<string>",
+        "song_service": "<int>",
+        "song_id": "<string>",
+        "donation_amount": "<int>",
+      },
+    ]
+}
 ```
 
 #### `GET /api/lastdonors`
@@ -58,13 +60,14 @@ Welcome to the magna wiki!
 
 - Response: Status 200
 ```json
-[
-  {
-    "text": "<string>",
-    "song_service": "<int>",
-    "song_id": "<string>",
-    "donation_amount": "<int>",
-  },
-  ...
-]
+{
+   "submissions": [
+      {
+        "text": "<string>",
+        "song_service": "<int>",
+        "song_id": "<string>",
+        "donation_amount": "<int>",
+      },
+    ]
+}
 ```
