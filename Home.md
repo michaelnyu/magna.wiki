@@ -8,13 +8,13 @@ Welcome to the magna wiki!
 - Creates a new user submission
 - This endpoint is called every time somebody wants to submit an entry
 
-- Response: Status 201
+- Request: 
 ```json
 {
-  "submission_number": "<int>",
   "text": "<string>",
   "song_service": "<int>",
   "song_id": "<string>",
-  "donation_amount": "<int>"
+  "donation_amount": "<int>",
 }
 ```
+- Response: Status 201
