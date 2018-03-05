@@ -19,6 +19,7 @@
 
 
 ## POST /api/entries/
+### create user entry
 
 ### Request
 ```
@@ -34,6 +35,7 @@
 ```
 
 ## GET /api/entries/
+### get all user entry
 
 ### Response
 ```
@@ -51,6 +53,7 @@
 ```
 
 ## GET /api/name/:name
+### get user entry by name
 
 ### Response
 ```
@@ -67,6 +70,7 @@
 ]
 ```
 ## GET /api/donations/
+### get total donations
 
 ### Response
 ```
