@@ -18,7 +18,7 @@
 ***
 
 
-## List: POST /api/entries/
+## POST /api/entries/
 
 ### Request
 ```
@@ -33,7 +33,7 @@
 }
 ```
 
-## List: GET /api/entries/
+## GET /api/entries/
 
 ### Response
 ```
