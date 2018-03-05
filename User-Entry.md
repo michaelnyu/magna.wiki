@@ -2,7 +2,7 @@
 ## Model
 
 ### User Entry
-```json
+```
 {
         name = models.CharField(max_length=100)
 	text = models.CharField(max_length=255)
