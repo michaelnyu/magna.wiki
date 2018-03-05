@@ -20,15 +20,15 @@
 
 ## List: POST /api/codes/
 
-### Response
+### Request
 ```
 {
-    "body": {
+    "body": JSON.stringify({
         "name": string,
         "text": string,
         "donation": number,
         "votes": number,
         "character": JSONObject
-     }
+     })
 }
 ```
