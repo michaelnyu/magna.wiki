@@ -66,4 +66,12 @@
    }, ...
 ]
 ```
+## GET /api/donations/
+
+### Response
+```
+{
+   "total": number
+}
+```
 
