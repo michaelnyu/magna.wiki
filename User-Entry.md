@@ -21,7 +21,7 @@
 ## List: POST /api/codes/
 
 ### Response
-```json
+```
 {
     "body": {
         "name": string,
