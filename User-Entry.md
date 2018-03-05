@@ -49,3 +49,21 @@
    }, ...
 ]
 ```
+
+## GET /api/name/:name
+
+### Response
+```
+[
+   {
+        "name": string,
+        "text": string,
+        "donation": number,
+        "votes": number,
+        "character": JSONObject
+        "created_at": DateTimeField (string),
+        "updated_at": DateTimeField (string)
+   }, ...
+]
+```
+
